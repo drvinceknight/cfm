@@ -14,29 +14,31 @@ reasoning behind every answer is in the sections below. Deck:
 |--:|:--|:--|
 | 2 | A presentation is a performance | It is not your slides. If they could get it all without you, you wrote a document |
 | 3 | Three more claims | They will look at whatever you put up; less is more; teaching and presenting are not the same thing |
-| 4 | What to watch for | Fill one column per recording, from the room. Hold the band back until the discussion has run |
+| 4 | Watch another one | Just the invitation, so the rest is yours to annotate. The questions to put afterwards are below. Hold the band back until the discussion has run |
 | 5 | Communication is 30% of the project mark | Paper and presentation marked together, on five things. One mark covers both |
 | 6 | Fifteen minutes. Spend it. | No single right answer. A workable shape: 3, 3, 5, 2, 2. Wrong: eleven minutes of mathematics and three of software |
 | 7 | Scenes, not slides | A scene is not a slide. One scene may need three slides, or none. Planning in slides produces a transcript |
 | 8 | The demonstration is recorded | A failure left in the recording is worse than a live one, because nobody watched it back. Rehearse once, view once |
 | 9 | This week's reading | Principles of presentation, and the documentation chapter |
-| 10 | Four sections. Which is which? | In the order on the slide: how-to guide, tutorial, explanation, reference |
+| 10 | Four sections. Which is which? | Tutorial C and G; How to A and H; Reference D and E; Explanation B and F. Push for what each would hold in their own library |
 | 11 | README, or docstring? | README to decide and to learn; docstrings to read one function. Both. A good name is documentation that cannot go out of date |
 | 12 | How do you know it is enough? | Give it to another group. Suggest they swap READMEs in this week's meeting |
-| 13 | Before you leave | Who speaks is theirs to decide, on whatever makes the best talk; rotate the roles; Week 10 minutes to the next session. Last of five |
+| 13 | The paper, or the documentation? | Nothing on screen but `main.tex` and `README.md`. Lead them to: the paper argues, is read once by us, Communication 30%; the documentation instructs, is read many times by whoever uses it, Scope 50% |
+| 14 | Before you leave | Who speaks is theirs to decide, on whatever makes the best talk; rotate the roles; Week 10 minutes to the next session. Last of five |
 
 ## Format
 
 A group-work week. The single hour is **not** a lecture on presenting:
 students work through the principles of presentation themselves. This
 week is the second of the two exceptions to the question-and-signpost
-format, because the hour is given over to watching **student
-presentations from past years**.
+format, because the hour is given over to watching **a student
+presentation from a past year**.
 
 ## In class session
 
-Show recorded presentations from previous cohorts, then take the
-discussion that follows.
+Show one recorded presentation from a previous cohort, then take the
+discussion that follows. This is a different recording from the one
+shown in Week 8, which is why the deck calls it another example.
 
 Past student work is the right material here, and better than a
 presentation of your own, for two reasons. It is the actual standard
@@ -45,14 +47,13 @@ years of practice, so it is attainable. And it is the same 15 minutes,
 on the same kind of library, under the same constraints, which makes
 every observation transferable.
 
-Show two or three, and pick them at different levels rather than three
-strong ones. A presentation that runs out of material at nine minutes,
-or that spends eleven minutes on the mathematics and three on the
-software, teaches more than a polished one, because the failure is
-visible and nameable. Say which band each sits in once the class has
-discussed it.
+With only one to show, pick a middling one rather than the best you
+have. A presentation that runs out of material at nine minutes, or that
+spends eleven minutes on the mathematics and three on the software,
+teaches more than a polished one, because the failure is visible and
+nameable. Say which band it sits in once the class has discussed it.
 
-After each one, ask what worked and what did not before giving your own
+Afterwards, ask what worked and what did not before giving your own
 reading. Questions worth putting to the room:
 
 - How long was spent before the first mention of the library?
@@ -80,19 +81,23 @@ There is a write-on deck at
 Slides 2 and 3 are the frame, two minutes at most, before the first
 recording goes on.
 
-Slide 4 is the one to keep coming back to. It is a grid: five questions
-down the side, three columns for the three presentations. Put it up
-after each one and fill a column in from the room. The last row is the
-band, which you give once the discussion has run.
+Slide 4 is the invitation and nothing else, so the page is yours to
+annotate while the recording runs. The questions to put to the room
+afterwards are in the section above. The band is the last thing you
+give, once the discussion has run.
 
-Slides 5 to 8 are for after the last recording. They cover what
+Slides 5 to 8 are for after the recording. They cover what
 Communication is marked on, a fifteen minute budget each group fills in
 for its own talk, a storyboard of eight empty scenes, and the point
 about the recorded demonstration. Slide 6 is the most useful thing in
 the hour, because the commonest failure becomes visible as soon as the
 numbers are written down.
 
-Slides 9 to 12 are this week's documentation chapter. Answers to
+Slides 9 to 12 are this week's documentation chapter, and slide 13
+closes it by separating the paper from the documentation, which is the
+question groups start asking in this week. Slide 10 is a matching
+exercise: eight items at the bottom, four empty section cards at the
+top, and you draw the line as the room calls each one out. Answers to
 everything are at the end of these notes.
 
 ## What students work through on their own
@@ -104,12 +109,15 @@ everything are at the end of these notes.
 
 ## This week's Python
 
-The Python chapter this week is documentation, and the deck puts three
+The Python chapter this week is documentation, and the deck puts four
 questions to the room.
 
-**Slide 10, four sections, which is which?** The four analogies, in the
-order they appear, are a how-to guide, a tutorial, an explanation and a
-reference. Take them in whatever order the room offers. What matters is
+**Slide 10, four sections, which is which?** Eight items, two to a
+section. Tutorial takes C and G, How to takes A and H, Reference takes D
+and E, and Explanation takes B and F. Each section has one kitchen
+analogy and one thing somebody would actually write, so a group that has
+the analogy but cannot name its own version has not finished the
+thought. Take them in whatever order the room offers. What matters is
 the reason behind each: a recipe tells you to chop the onion without
 saying why, a first time in a kitchen is somebody being shown every
 step, the chemistry of a cooked onion is understanding, and the list of
@@ -130,6 +138,30 @@ The criterion is that the README would be usable by somebody outside
 the group with no extra help, and swapping READMEs with the group at
 the next table tests exactly that in ten minutes. Suggest they do it in
 this week's meeting.
+
+**Slide 13, the paper or the documentation?** This is the question
+groups start asking as soon as they have both files open, and it is
+worth answering properly rather than in passing. The slide shows only
+the two filenames and two empty spaces, so the points below are ones to
+lead the room to rather than to read out. Take them in whatever order
+the discussion produces them.
+
+The paper argues. It covers why anyone should care, what already exists,
+what theirs adds, and the references. It is read once, by us, and it is
+marked under Communication at 30%.
+
+The documentation instructs. It covers how to install the library, how
+to do one job with it, what each function takes and returns, and why it
+works that way. It is read many times, by whoever uses the library, and
+it is marked under Scope at 50%.
+
+What settles most cases is who the reader is, and the line worth landing
+at the end is that nobody installs a paper and nobody cites
+documentation. It is on the answer build of the slide, under the two
+boxes. The overlap students worry about, the summary and the statement
+of need, is real: both say what the library is for. The paper says it to
+somebody deciding whether the work was worth doing, and the README says
+it to somebody deciding whether to install it.
 
 ## Questions that come up
 
@@ -155,12 +187,12 @@ Send the following message before class:
 
     Hi all,
 
-    In this week's session I will show you presentations given by
-    students in previous years for this exact piece of coursework.
+    In this week's session I will show you another presentation given
+    by students in a previous year for this exact piece of coursework.
 
-    You do not need to prepare anything. It is worth coming: these are
-    the real thing at the real length, so it is much easier to aim at
-    them than at a description of what is wanted.
+    You do not need to prepare anything. It is worth coming: it is the
+    real thing at the real length, so it is much easier to aim at that
+    than at a description of what is wanted.
 
     Please get in touch if I can assist with anything,
     Vince
@@ -171,8 +203,8 @@ Send the following message after class:
 
     Hi all,
 
-    Today we watched presentations from previous years' groups and
-    discussed what made them work and where they lost time.
+    Today we watched another presentation from a previous year's group
+    and discussed what made it work and where it lost time.
 
     What to work through on your own: the principles of presentation,
     https://vknight.org/pop/
